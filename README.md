@@ -7,7 +7,7 @@
          \/          \/         \/    \/                \/     \/     \/                   
           \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
 
-]]--
+]]---
 
 local v0 = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
 local v1 = v0:CreateWindow({
